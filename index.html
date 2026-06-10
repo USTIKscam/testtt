@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Демонстрационный сайт ветеринарной клиники с услугами, онлайн-записью, контактами и быстрыми кнопками связи.">
+  <meta property="og:title" content="VetLine — демо-сайт ветеринарной клиники">
+  <meta property="og:description" content="Демонстрационный сайт ветеринарной клиники с услугами, онлайн-записью, контактами и быстрыми кнопками связи.">
+  <meta property="og:type" content="website">
+  <title>VetLine — демо-сайт ветеринарной клиники</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero" aria-label="VetLine">
+        <span class="logo-mark">VL</span>
+        <span>VetLine</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Основное меню">
+        <a href="#services">Услуги</a>
+        <a href="#doctors">Врачи</a>
+        <a href="#prices">Цены</a>
+        <a href="#steps">Как записаться</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+        <div class="nav-mobile-actions">
+          <button class="btn btn-primary js-scroll-to-form" type="button">Записаться</button>
+          <button class="btn btn-danger js-emergency" type="button">Срочный случай</button>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary btn-small js-scroll-to-form" type="button">Записаться</button>
+        <button class="btn btn-danger btn-small js-emergency" type="button">Срочный случай</button>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="mainNav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-band" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Демо-сайт ветеринарной клиники в Вашем городе</span>
+          <h1>Ветеринарная помощь для ваших питомцев</h1>
+          <p class="hero-text">Приём, вакцинация, УЗИ, анализы, хирургия и консультации. Запишитесь онлайн или свяжитесь с нами в удобном мессенджере.</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary js-scroll-to-form" type="button">Записаться на приём</button>
+            <a class="btn btn-outline" href="tel:+375000000000">Позвонить</a>
+            <a class="btn btn-messenger" href="https://t.me/vetline_demo" target="_blank" rel="noopener">Написать в Telegram</a>
+          </div>
+          <div class="hero-note">
+            <span>Пн–Пт 09:00–20:00</span>
+            <span>Сб–Вс 10:00–18:00</span>
+          </div>
+        </div>
+
+        <div class="pet-card" aria-label="Визуальный блок VetLine">
+          <div class="pet-illustration">
+            <div class="cat-shape">
+              <span class="ear left"></span>
+              <span class="ear right"></span>
+              <span class="eye left"></span>
+              <span class="eye right"></span>
+              <span class="nose"></span>
+            </div>
+            <div class="dog-shape">
+              <span class="ear left"></span>
+              <span class="ear right"></span>
+              <span class="eye left"></span>
+              <span class="eye right"></span>
+              <span class="nose"></span>
+            </div>
+          </div>
+          <div class="floating-tags">
+            <span>УЗИ</span>
+            <span>Вакцинация</span>
+            <span>Анализы</span>
+            <span>Хирургия</span>
+          </div>
+          <div class="pet-card-footer">
+            <strong>Онлайн-запись за пару минут</strong>
+            <p>Клиника свяжется и уточнит детали перед визитом.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-actions">
+      <div class="container quick-grid">
+        <article class="action-card">
+          <span class="icon">📅</span>
+          <h3>Записаться на приём</h3>
+          <p>Выберите удобное время и коротко опишите ситуацию.</p>
+          <button class="link-button js-scroll-to-form" type="button">Заполнить форму</button>
+        </article>
+        <article class="action-card urgent">
+          <span class="icon">☎</span>
+          <h3>Срочный случай</h3>
+          <p>Если питомцу резко плохо, лучше сразу связаться с клиникой.</p>
+          <button class="link-button js-emergency" type="button">Что делать</button>
+        </article>
+        <article class="action-card">
+          <span class="icon">💉</span>
+          <h3>Вакцинация</h3>
+          <p>Подскажем, с чего начать и как подготовить питомца.</p>
+          <button class="link-button js-scroll-to-form" type="button">Записаться</button>
+        </article>
+        <article class="action-card">
+          <span class="icon">🔬</span>
+          <h3>Анализы и УЗИ</h3>
+          <p>Помогаем с диагностикой и направляем к нужному специалисту.</p>
+          <button class="link-button js-scroll-to-form" type="button">Уточнить</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-heading" id="prices">
+          <span class="eyebrow">Направления</span>
+          <h2>Услуги клиники</h2>
+          <p>Основные услуги, которые можно показать на сайте будущей ветеринарной клиники.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card"><span class="icon">🩺</span><h3>Первичный приём</h3><p>Осмотр, сбор информации и рекомендации по следующим шагам.</p><strong>от 35 BYN</strong><button class="btn btn-soft js-scroll-to-form" type="button">Записаться</button></article>
+          <article class="service-card"><span class="icon">💉</span><h3>Вакцинация</h3><p>Плановая вакцинация и консультация по графику прививок.</p><strong>от 45 BYN</strong><button class="btn btn-soft js-scroll-to-form" type="button">Записаться</button></article>
+          <article class="service-card"><span class="icon">🖥</span><h3>УЗИ</h3><p>Диагностика по направлению врача или при плановом обследовании.</p><strong>от 50 BYN</strong><button class="btn btn-soft js-scroll-to-form" type="button">Записаться</button></article>
+          <article class="service-card"><span class="icon">🔬</span><h3>Анализы</h3><p>Базовые исследования для уточнения состояния питомца.</p><strong>от 20 BYN</strong><button class="btn btn-soft js-scroll-to-form" type="button">Записаться</button></article>
+          <article class="service-card"><span class="icon">🧤</span><h3>Хирургия</h3><p>Плановые процедуры после консультации и оценки состояния.</p><strong>по согласованию</strong><button class="btn btn-soft js-scroll-to-form" type="button">Записаться</button></article>
+          <article class="service-card"><span class="icon">🦷</span><h3>Стоматология</h3><p>Осмотр полости рта и рекомендации по уходу за зубами.</p><strong>от 40 BYN</strong><button class="btn btn-soft js-scroll-to-form" type="button">Записаться</button></article>
+          <article class="service-card"><span class="icon">📍</span><h3>Чипирование</h3><p>Идентификация питомца и консультация по документам.</p><strong>от 35 BYN</strong><button class="btn btn-soft js-scroll-to-form" type="button">Записаться</button></article>
+          <article class="service-card"><span class="icon">🛡</span><h3>Обработка от паразитов</h3><p>Подбор профилактики с учётом возраста и образа жизни.</p><strong>от 25 BYN</strong><button class="btn btn-soft js-scroll-to-form" type="button">Записаться</button></article>
+          <article class="service-card"><span class="icon">🏠</span><h3>Вызов врача на дом</h3><p>Удобный формат, если питомцу трудно приехать в клинику.</p><strong>от 60 BYN</strong><button class="btn btn-soft js-scroll-to-form" type="button">Записаться</button></article>
+          <article class="service-card"><span class="icon">💬</span><h3>Консультация по уходу</h3><p>Питание, уход, адаптация, подготовка к поездке и профилактика.</p><strong>от 30 BYN</strong><button class="btn btn-soft js-scroll-to-form" type="button">Записаться</button></article>
+        </div>
+
+        <p class="price-note">Цены указаны для демонстрации. Точная стоимость зависит от ситуации и уточняется в клинике.</p>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container attention-grid">
+        <div>
+          <span class="eyebrow">Когда не ждать</span>
+          <h2>Когда нужно обратиться</h2>
+          <p>Если вы сомневаетесь, лучше уточнить состояние питомца у специалиста.</p>
+        </div>
+        <div class="symptoms-list">
+          <span>питомец не ест</span>
+          <span>рвота или понос</span>
+          <span>травма</span>
+          <span>проблемы с дыханием</span>
+          <span>вялость</span>
+          <span>зуд, выпадение шерсти</span>
+          <span>плановая вакцинация</span>
+          <span>подготовка к поездке</span>
+        </div>
+        <div class="warning-box">
+          <strong>При остром состоянии лучше сразу звонить в клинику.</strong>
+          <a class="btn btn-danger" href="tel:+375000000000">Позвонить</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="appointment">
+      <div class="container form-layout">
+        <div class="form-copy">
+          <span class="eyebrow">Онлайн-запись</span>
+          <h2>Записаться на приём</h2>
+          <p>Оставьте заявку, и клиника свяжется для уточнения деталей. В демо-версии данные не отправляются на сервер.</p>
+          <div class="last-request" id="lastRequest">
+            <h3>Последняя заявка</h3>
+            <p>Пока заявок нет. Заполните форму, чтобы показать демо-сценарий клиенту.</p>
+          </div>
+        </div>
+
+        <form class="appointment-form" id="appointmentForm" novalidate>
+          <div class="form-row">
+            <label>Имя владельца*<input type="text" name="ownerName" required placeholder="Например, Анна"></label>
+            <label>Телефон*<input type="tel" name="phone" required placeholder="+375 00 000-00-00"></label>
+          </div>
+          <div class="form-row">
+            <label>Удобный мессенджер
+              <select name="messenger">
+                <option>Telegram</option>
+                <option>Viber</option>
+                <option>WhatsApp</option>
+                <option>Звонок</option>
+              </select>
+            </label>
+            <label>Вид питомца
+              <select name="petType">
+                <option>Собака</option>
+                <option>Кошка</option>
+                <option>Другое</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>Имя питомца<input type="text" name="petName" placeholder="Например, Луна"></label>
+            <label>Возраст питомца<input type="text" name="petAge" placeholder="Например, 3 года"></label>
+          </div>
+          <label>Причина обращения*<input type="text" name="reason" required placeholder="Например, вакцинация или консультация"></label>
+          <div class="form-row">
+            <label>Желаемая дата*<input type="date" name="date" required></label>
+            <label>Желаемое время<input type="time" name="time"></label>
+          </div>
+          <label>Комментарий<textarea name="comment" rows="4" placeholder="Дополнительная информация о питомце"></textarea></label>
+          <p class="form-error" id="formError" aria-live="polite"></p>
+          <button class="btn btn-primary btn-wide" type="submit">Отправить заявку</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="steps">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Простой путь</span>
+          <h2>Как проходит запись</h2>
+        </div>
+        <div class="steps-grid">
+          <article><span>1</span><h3>Клиент выбирает услугу</h3><p>Находит нужное направление или пишет кратко о ситуации.</p></article>
+          <article><span>2</span><h3>Заполняет короткую форму</h3><p>Оставляет контакты, дату и удобный способ связи.</p></article>
+          <article><span>3</span><h3>Клиника связывается</h3><p>Администратор уточняет детали и подтверждает визит.</p></article>
+          <article><span>4</span><h3>Питомец приезжает</h3><p>В назначенное время владелец приезжает на приём.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="doctors">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Команда</span>
+          <h2>Врачи VetLine</h2>
+          <p>Вымышленные специалисты для демонстрационного сайта.</p>
+        </div>
+        <div class="doctor-grid">
+          <article class="doctor-card"><div class="avatar">МК</div><h3>Марина Коваль</h3><p>Ветеринарный терапевт</p><span>Опыт: 7 лет</span><small>Первичный приём, профилактика, уход, вакцинация.</small></article>
+          <article class="doctor-card"><div class="avatar">АР</div><h3>Алексей Руденко</h3><p>Ветеринарный хирург</p><span>Опыт: 9 лет</span><small>Плановые процедуры, консультации перед операцией.</small></article>
+          <article class="doctor-card"><div class="avatar">ИС</div><h3>Ирина Сокол</h3><p>Специалист УЗИ и диагностики</p><span>Опыт: 6 лет</span><small>УЗИ, анализы, диагностический маршрут.</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container benefits-grid">
+        <div>
+          <span class="eyebrow">Почему удобно</span>
+          <h2>Преимущества сайта для клиники</h2>
+          <p>Такая структура помогает владельцам питомцев быстро понять услуги и связаться с клиникой.</p>
+        </div>
+        <div class="benefit-list">
+          <span>удобная запись онлайн</span>
+          <span>связь через мессенджеры</span>
+          <span>понятные услуги</span>
+          <span>заботливый подход</span>
+          <span>диагностика и лечение в одном месте</span>
+          <span>напоминания о вакцинации</span>
+          <span>возможность вызвать врача на дом</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Демо-отзывы</span>
+          <h2>Что могут писать клиенты</h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card"><p>“Записались через форму, нам быстро перезвонили и уточнили детали. Удобно, что вся информация есть на сайте.”</p><strong>Клиент VetLine</strong></article>
+          <article class="review-card"><p>“Понравилось, что можно сразу выбрать мессенджер и не искать контакты по разным страницам.”</p><strong>Владелец кота</strong></article>
+          <article class="review-card"><p>“Нужно было уточнить вакцинацию перед поездкой. На сайте понятно, куда нажать и какие данные оставить.”</p><strong>Владелец собаки</strong></article>
+          <article class="review-card"><p>“Хорошо, что есть блок про срочные случаи. Сразу понятно, когда лучше звонить, а не ждать ответа на заявку.”</p><strong>Посетитель сайта</strong></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container faq-layout">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>Частые вопросы</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item"><button type="button">Нужно ли записываться заранее?</button><p>Да, так проще подобрать удобное время и подготовить специалиста к визиту.</p></div>
+          <div class="faq-item"><button type="button">Можно ли прийти без записи?</button><p>В демо-сценарии можно оставить срочный контакт, но при остром состоянии лучше звонить.</p></div>
+          <div class="faq-item"><button type="button">Делаете ли вы УЗИ?</button><p>Да, УЗИ указано как одно из направлений клиники.</p></div>
+          <div class="faq-item"><button type="button">Можно ли вызвать врача на дом?</button><p>Да, на сайте есть направление вызова врача на дом.</p></div>
+          <div class="faq-item"><button type="button">Какие животные принимаются?</button><p>В форме можно выбрать собаку, кошку или другой вид питомца.</p></div>
+          <div class="faq-item"><button type="button">Как подготовиться к вакцинации?</button><p>Клиника уточнит возраст, состояние питомца и подскажет подготовку перед визитом.</p></div>
+          <div class="faq-item"><button type="button">Как узнать стоимость?</button><p>На сайте указаны демонстрационные цены “от”. Точную стоимость уточняют в клинике.</p></div>
+          <div class="faq-item"><button type="button">Что делать при срочном случае?</button><p>Если питомцу срочно плохо, лучше сразу позвонить в клинику.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container contacts-grid">
+        <div>
+          <span class="eyebrow">Контакты</span>
+          <h2>Свяжитесь с VetLine</h2>
+          <div class="contact-list">
+            <a href="tel:+375000000000">+375 00 000-00-00</a>
+            <a href="https://t.me/vetline_demo" target="_blank" rel="noopener">Telegram: @vetline_demo</a>
+            <a href="viber://chat?number=%2B375000000000">Viber</a>
+            <a href="https://wa.me/375000000000" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:hello@vetline-demo.by">hello@vetline-demo.by</a>
+            <span>Ваш город, ул. Примерная, 10</span>
+            <span>Пн–Пт 09:00–20:00, Сб–Вс 10:00–18:00</span>
+          </div>
+        </div>
+        <div class="map-placeholder">
+          <span>Здесь может быть карта с адресом клиники</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="#hero"><span class="logo-mark">VL</span><span>VetLine</span></a>
+        <p>Демо-пример сайта ветеринарной клиники с услугами, записью и быстрыми контактами.</p>
+      </div>
+      <nav aria-label="Меню в футере">
+        <a href="#services">Услуги</a>
+        <a href="#doctors">Врачи</a>
+        <a href="#appointment">Запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div>
+        <a href="tel:+375000000000">+375 00 000-00-00</a>
+        <a href="mailto:hello@vetline-demo.by">hello@vetline-demo.by</a>
+        <p class="disclaimer">Демонстрационный сайт. Не является сайтом реальной клиники.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal" id="emergencyModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="emergencyTitle">
+      <button class="modal-close" type="button" aria-label="Закрыть">×</button>
+      <h2 id="emergencyTitle">Срочный случай</h2>
+      <p>Если питомцу срочно плохо, лучше сразу позвонить в клинику.</p>
+      <a class="btn btn-danger" href="tel:+375000000000">Позвонить сейчас</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
